@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nouman Naeem | AI Student & Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <!-- Font Awesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        .bokeh-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .bubble {
+            position: absolute;
+            background: rgba(203, 213, 225, 0.4);
+            border-radius: 50%;
+        }
+        .dark .bubble {
+            background: rgba(30, 41, 59, 0.4);
+        }
+        .avatar-ring {
+            border: 8px solid rgba(56, 189, 248, 0.2);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-700 dark:bg-slate-900 dark:text-slate-300 transition-colors duration-300">
+
+    <!-- Bokeh Background -->
+    <div class="bokeh-bg">
+        <div class="bubble w-16 h-16 top-10 left-10"></div>
+        <div class="bubble w-24 h-24 top-1/4 right-20"></div>
+        <div class="bubble w-12 h-12 top-1/2 left-5"></div>
+        <div class="bubble w-20 h-20 bottom-10 right-1/3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center bg-white/70 dark:bg-slate-800/70 backdrop-blur-md rounded-full my-6 shadow-sm border border-white/40 dark:border-slate-700/40 sticky top-4 z-50">
+        <div class="text-xl font-bold text-slate-800 dark:text-white">Nouman<span class="text-sky-500">.Dev</span></div>
+        <div class="hidden md:flex space-x-8 font-medium text-slate-600 dark:text-slate-300">
+            <a href="#home" class="hover:text-sky-500 transition">Home</a>
+            <a href="#about" class="hover:text-sky-500 transition">About</a>
+            <a href="#skills" class="hover:text-sky-500 transition">Skills</a>
+            <a href="#experience" class="hover:text-sky-500 transition">Experience & Education</a>
+            <a href="#work" class="hover:text-sky-500 transition">Work</a>
+            <a href="#contact" class="hover:text-sky-500 transition">Contact</a>
+        </div>
+        <div class="flex items-center space-x-4">
+            <button id="theme-toggle" class="p-2 text-slate-600 dark:text-slate-300 hover:text-sky-500 transition" aria-label="Toggle Dark Mode">
+                <i id="theme-icon" class="fa-regular fa-moon text-lg"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home" class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-12 items-center bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12">
+        <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-500 bg-sky-50 dark:bg-sky-950/30 px-3 py-1 rounded-full"><i class="fa-solid fa-location-dot mr-1"></i> Mingora, Swat, Pakistan</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-800 dark:text-white leading-tight mt-3">
+                Hi, I'm <span class="text-sky-500">Nouman Naeem</span>
+            </h1>
+            <p class="text-md font-medium text-slate-500 dark:text-slate-400 mt-2">
+                AI Student & Swat Board Topper | Creator of RAG-based Video & PDF Chat Tools | Seeking Internships
+            </p>
+            <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed text-sm">
+                I am a dedicated student building a strong foundation in Artificial Intelligence with a deep interest in intelligent systems, automation, and decision-making pipelines. I love transforming complex real-world challenges into data-driven applications.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4 items-center">
+                <a href="resume.html" target="_blank" class="px-6 py-3 bg-gradient-to-r from-sky-500 to-blue-600 text-white font-medium rounded-full shadow-lg shadow-sky-500/20 hover:opacity-90 transition flex items-center gap-2 text-sm">
+                    <i class="fa-regular fa-file-lines"></i> Resume / CV
+                </a>
+                <a href="#contact" class="px-6 py-3 border border-sky-500 text-sky-600 dark:text-sky-400 font-medium rounded-full hover:bg-sky-50 dark:hover:bg-sky-950/30 transition text-sm">
+                    Contact Me
+                </a>
+                <div class="flex space-x-3 ml-2">
+                    <a href="https://github.com/nxman-dev" target="_blank" class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-sm border border-slate-200 dark:border-slate-700 hover:text-sky-500 hover:border-sky-500 dark:hover:text-sky-400 dark:hover:border-sky-400 transition text-lg" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nouman-naeem-ak" target="_blank" class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-sm border border-slate-200 dark:border-slate-700 hover:text-sky-500 hover:border-sky-500 dark:hover:text-sky-400 dark:hover:border-sky-400 transition text-lg" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center relative">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden avatar-ring bg-slate-200 dark:bg-slate-700">
+                <img src="Profile.png" alt="Nouman Naeem Profile Picture" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-12 items-center bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12">
+        <div class="flex justify-center order-2 md:order-1">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden avatar-ring bg-slate-200 dark:bg-slate-700">
+              <img src="read.png" alt="About Me Profile" class="w-full h-full object-cover bg-slate-50 dark:bg-slate-900">
+            </div>
+        </div>
+        <div class="order-1 md:order-2">
+            <h2 class="text-3xl font-bold text-slate-800 dark:text-white">About <span class="text-sky-500">Me</span></h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed text-sm">
+                My academic journey reflects consistency and excellence, highlighted by finishing as the Topper of Computer Science for the Swat Board. I am passionate about exploring the intersection of modern software architectures, machine learning, and automation to solve functional operational challenges from the ground up.
+            </p>
+            <div class="mt-6 grid grid-cols-3 gap-4 text-center">
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="text-xl md:text-2xl font-bold text-sky-500">1st</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">Swat Board Topper</div>
+                </div>
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="text-xl md:text-2xl font-bold text-sky-500">CEH</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">Certified Ethical Hacker</div>
+                </div>
+                <div class="bg-white p-4 dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                    <div class="text-xl md:text-2xl font-bold text-sky-500">Active</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">KPITB Trainee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills & Certifications Section -->
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-12 bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-slate-800 dark:text-white">Expertise & <span class="text-sky-500">Credentials</span></h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-2">Specialized skill architectures and core technical competencies</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- AI Expertise Card -->
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                <div class="text-sky-500 text-2xl mb-3"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="text-md font-bold text-slate-800 dark:text-white mb-3">AI & Natural Language Processing</h3>
+                <ul class="space-y-2 text-xs text-slate-600 dark:text-slate-400">
+                    <li><i class="fa-solid fa-check text-sky-500 mr-1"></i> Retrieval-Augmented Generation (RAG)</li>
+                    <li><i class="fa-solid fa-check text-sky-500 mr-1"></i> Vector Databases</li>
+                    <li><i class="fa-solid fa-check text-sky-500 mr-1"></i> Natural Language Processing (NLP)</li>
+                </ul>
+            </div>
+
+            <!-- Engineering Frameworks Card -->
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                <div class="text-emerald-500 text-2xl mb-3"><i class="fa-solid fa-code"></i></div>
+                <h3 class="text-md font-bold text-slate-800 dark:text-white mb-3">Software & Engineering</h3>
+                <ul class="space-y-2 text-xs text-slate-600 dark:text-slate-400">
+                    <li><i class="fa-solid fa-check text-emerald-500 mr-1"></i> Python & Java OOP</li>
+                    <li><i class="fa-solid fa-check text-emerald-500 mr-1"></i> Native C Systems Architectures</li>
+                    <li><i class="fa-solid fa-check text-emerald-500 mr-1"></i> Tailwind CSS & HTML5 Suite</li>
+                </ul>
+            </div>
+
+            <!-- Credentials & Languages Card -->
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+                <div class="text-purple-500 text-2xl mb-3"><i class="fa-solid fa-certificate"></i></div>
+                <h3 class="text-md font-bold text-slate-800 dark:text-white mb-3">Certifications & Languages</h3>
+                <div class="mb-3">
+                    <span class="inline-block text-[11px] bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-400 px-2 py-1 rounded font-medium border border-purple-100 dark:border-purple-900/40">Certified Ethical Hacking (CEH)</span>
+                </div>
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-100 dark:border-slate-700">
+                    <span class="text-[10px] px-2 py-0.5 bg-slate-100 dark:bg-slate-900 text-slate-500 rounded">English (Professional)</span>
+                    <span class="text-[10px] px-2 py-0.5 bg-slate-100 dark:bg-slate-900 text-slate-500 rounded">Urdu (Professional)</span>
+                    <span class="text-[10px] px-2 py-0.5 bg-slate-100 dark:bg-slate-900 text-slate-500 rounded">Pashto (Native)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="max-w-6xl mx-auto px-6 py-12 bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12">
+        <div class="grid md:grid-cols-2 gap-12">
+            
+            <!-- Experience Block Column -->
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 dark:text-white mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-briefcase text-sky-500 text-xl"></i> Experience
+                </h2>
+                <div class="space-y-6 border-l-2 border-slate-200 dark:border-slate-700 pl-4 ml-2">
+                    <!-- KPITB -->
+                    <div class="relative">
+                        <div class="absolute -left-[21px] top-1.5 bg-sky-500 w-2.5 h-2.5 rounded-full"></div>
+                        <span class="text-[11px] font-semibold text-sky-500 bg-sky-50 dark:bg-sky-950/30 px-2 py-0.5 rounded-full">Jan 2026 - Present</span>
+                        <h3 class="text-base font-bold text-slate-800 dark:text-white mt-2">Internship Trainee</h3>
+                        <p class="text-xs text-slate-400">Khyber Pakhtunkhwa Information Technology Board (KPITB)</p>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2 leading-relaxed">Engaging in technical engineering workflows, focusing heavily on modern LLM systems, local development frameworks, and contextual computational pipelines.</p>
+                    </div>
+                    <!-- NovaGlam -->
+                    <div class="relative">
+                        <div class="absolute -left-[21px] top-1.5 bg-slate-400 w-2.5 h-2.5 rounded-full"></div>
+                        <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded-full">Apr 2024 - Jul 2024</span>
+                        <h3 class="text-base font-bold text-slate-800 dark:text-white mt-2">Graphic Designer</h3>
+                        <p class="text-xs text-slate-400">NovaGlam</p>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2 leading-relaxed">Designed structured brand identity configurations, logo setups, custom color palette matrices, and digital layouts emphasizing clean layout compositions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Block Column -->
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800 dark:text-white mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-sky-500 text-xl"></i> Education
+                </h2>
+                <div class="space-y-6 border-l-2 border-slate-200 dark:border-slate-700 pl-4 ml-2">
+                    <!-- UEAS Swat -->
+                    <div class="relative">
+                        <div class="absolute -left-[21px] top-1.5 bg-sky-500 w-2.5 h-2.5 rounded-full"></div>
+                        <span class="text-[11px] font-semibold text-sky-500 bg-sky-50 dark:bg-sky-950/30 px-2 py-0.5 rounded-full">Oct 2025 - Oct 2029</span>
+                        <h3 class="text-base font-bold text-slate-800 dark:text-white mt-2">BSAI, Artificial Intelligence</h3>
+                        <p class="text-xs text-slate-400">University of Engineering and Applied Sciences, UEAS Swat</p>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2 leading-relaxed">Diving into structured Object-Oriented layouts, advanced computational math algorithms, system local environments, and core engineering tracks.</p>
+                    </div>
+                    <!-- High School Board Topper -->
+                    <div class="relative">
+                        <div class="absolute -left-[21px] top-1.5 bg-yellow-500 w-2.5 h-2.5 rounded-full"></div>
+                        <span class="text-[11px] font-semibold text-yellow-600 bg-yellow-50 dark:bg-yellow-950/20 px-2 py-0.5 rounded-full"><i class="fa-solid fa-trophy mr-1"></i> CS Swat Board Topper</span>
+                        <h3 class="text-base font-bold text-slate-800 dark:text-white mt-2">High School, Computer Science</h3>
+                        <p class="text-xs text-slate-400">The Peace Schools and Colleges (2023 - 2025)</p>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2 leading-relaxed">Secured the first merit position across the regional educational board in Computer Science, reinforcing strong early foundations in mathematical and programmatic design patterns.</p>
+                    </div>
+                    <!-- Matric -->
+                    <div class="relative">
+                        <div class="absolute -left-[21px] top-1.5 bg-slate-400 w-2.5 h-2.5 rounded-full"></div>
+                        <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded-full">2021 - 2023</span>
+                        <h3 class="text-base font-bold text-slate-800 dark:text-white mt-2">Matric in Science</h3>
+                        <p class="text-xs text-slate-400">Allama Iqbal Public School Bara Bandai Swat</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="max-w-6xl mx-auto px-6 py-12 bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-slate-800 dark:text-white">Recent Built <span class="text-sky-500">Systems</span></h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Project 1: Custom RAG System -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col justify-between">
+                <div>
+                    <div class="h-48 overflow-hidden bg-slate-100 dark:bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop" alt="RAG Knowledge Base" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-800 dark:text-white">Multimodal RAG Chat System</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2">An advanced AI pipeline engineered during KPITB training allowing contextual queries directly against PDF document layouts and YouTube video runtime data streams.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0 flex gap-1 flex-wrap">
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">Python</span>
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">LangChain</span>
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">VectorDB</span>
+                </div>
+            </div>
+            
+            <!-- Project 2: Toll Plaza System -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col justify-between">
+                <div>
+                    <div class="h-48 overflow-hidden bg-slate-100 dark:bg-slate-900 flex items-center justify-center text-slate-300">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&auto=format&fit=crop" alt="Toll Plaza System" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-800 dark:text-white">Toll Plaza Logging System</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2">A backend computational terminal software architecture built in native, clean C to perform lightning-fast transactional logging and execution routines.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0 flex gap-1">
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">C Language</span>
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">Systems Terminal</span>
+                </div>
+            </div>
+
+            <!-- Project 3: Portfolio / Brand suite -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col justify-between">
+                <div>
+                    <div class="h-48 overflow-hidden bg-slate-100 dark:bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=500&auto=format&fit=crop" alt="Personal Portfolio Site" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-800 dark:text-white">Personal Portfolio & Web Tools</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-xs mt-2">Designed and engineered this glassmorphism modular framework with automated responsive layouts alongside small utility conversion modules.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0 flex gap-1">
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">HTML5 / CSS3</span>
+                    <span class="text-[10px] bg-slate-100 dark:bg-slate-900 px-2 py-0.5 rounded text-slate-600 dark:text-slate-400">Tailwind CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-12 bg-white/40 dark:bg-slate-800/40 backdrop-blur-md rounded-3xl p-8 border border-white/50 dark:border-slate-700/50 shadow-sm mb-12 grid md:grid-cols-2 gap-12 items-center">
+        <div class="flex justify-center">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden avatar-ring bg-slate-200 dark:bg-slate-700">
+                <img src="think.png" alt="Contact Section Profile" class="w-full h-full object-cover bg-slate-50 dark:bg-slate-900">
+            </div>
+        </div>
+        <div>
+            <h2 class="text-3xl font-bold text-slate-800 dark:text-white mb-6">Contact <span class="text-sky-500">Me</span></h2>
+            
+            <form action="https://submit-form.com/0Qto1dGWy" method="POST" class="space-y-4">
+                <input type="text" name="name" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-sky-500 text-sm text-slate-800 dark:text-white">
+                <input type="email" name="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-sky-500 text-sm text-slate-800 dark:text-white">
+                <textarea name="message" required placeholder="Your Message" rows="4" class="w-full px-4 py-3 rounded-xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-sky-500 text-sm text-slate-800 dark:text-white"></textarea>
+                <button type="submit" class="w-full py-3 bg-gradient-to-r from-sky-500 to-blue-600 text-white font-medium rounded-xl shadow-md hover:opacity-90 transition text-sm">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-slate-400 dark:text-slate-500 text-xs border-t border-slate-200/40 dark:border-slate-700/40 max-w-6xl mx-auto">
+        &copy; 2026 Nouman Naeem. All rights reserved.
+    </footer>
+
+    <!-- Dark Mode Script Logic -->
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeIcon.classList.replace('fa-regular', 'fa-solid');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeIcon.classList.replace('fa-solid', 'fa-regular');
+            themeIcon.classList.replace('fa-sun', 'fa-moon');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+                themeIcon.classList.replace('fa-solid', 'fa-regular');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+                themeIcon.classList.replace('fa-regular', 'fa-solid');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            }
+        });
+    </script>
+</body>
+</html>
